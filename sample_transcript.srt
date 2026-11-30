@@ -1,0 +1,11 @@
+1
+00:00:02,000 --> 00:00:05,500
+Welcome back to the studio, let us start with chapter one.
+
+2
+00:00:06,000 --> 00:00:09,200
+Actually hold on, retake that line from the top.
+
+3
+00:00:10,500 --> 00:00:15,000
+Today we are breaking down our audio post production workflow.
